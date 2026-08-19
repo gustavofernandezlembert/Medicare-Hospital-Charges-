@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T07:45:00Z",
+  "_captured_run_id": "r_cdc17f942aae45eba9c70892f58a74cc",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.medicare (32 rows, 9 columns).",
+    "NOTE: Wrote work.ruca (31 rows, 5 columns).",
+    "NOTE: Table gus.Medicare_NY_DRG689_WRUCA created.",
+    "NOTE: Wrote gus.Medicare_NY_DRG689_WRUCA (32 rows, 15 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

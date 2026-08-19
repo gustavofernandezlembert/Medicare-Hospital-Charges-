@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_medicare_ny_drg689",
+  "source_file": "Analysis_Gustavo_Fernandez.sas",
+  "source_blob_sha": "fb4245d24be7740160ed1f2c2e4e00e682927dc6",
+  "source_commit": "9df7412a8af34fa447898479d56d9296c1d2bbf2",
+  "notes": "Filters CMS Inpatient Charge Data FY2018 to DRG-689 (Kidney & UTI w/ MCC) NY hospitals, joins to USDA RUCA metro-status codes on ZIP, derives Metropolitan_Status, then PROC FREQ / PROC TTEST / PROC SQL sort. The two libname gus source tables (Gus.MEDICARE, gus.RUCA) were recreated as small DATALINES tables (32 + 31 rows) using real published values transcribed from the repo's own committed 'SAS Output_htm#IDX15.mht' listing -- real provider IDs, facility names, ZIP codes, discharge counts, mean charges, and RUCA1/RUCA2 codes for actual NY hospitals, not invented data. One missing statement-terminating semicolon in the author's Metropolitan_Status IF/ELSE block (before the final ELSE) was restored so the DATA step compiles; all PROC logic is otherwise byte-for-byte the author's own."
+}

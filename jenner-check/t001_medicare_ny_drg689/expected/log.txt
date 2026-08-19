@@ -1,0 +1,61 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.medicare
+
+NOTE: Processing inline DATALINES (32 lines)
+
+NOTE: Read 32 rows from DATALINES.
+NOTE: Wrote work.medicare (32 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.ruca
+
+NOTE: Processing inline DATALINES (31 lines)
+
+NOTE: Read 31 rows from DATALINES.
+NOTE: Wrote work.ruca (31 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Library GUS assigned path=/tmp/work/r_cdc17f942aae45eba9c70892f58a74cc/work/cc399faf-ece1-4053-adac-e1dda5fe7467.
+NOTE: DATA gus.medicare
+
+
+NOTE: Read 32 rows from work.medicare.
+NOTE: Wrote gus.medicare (32 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA gus.ruca
+
+
+NOTE: Read 31 rows from work.ruca.
+NOTE: Wrote gus.ruca (31 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table gus.Medicare_NY_DRG689 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table gus.Medicare_NY_DRG689_WRUCA created.
+NOTE: PROC SQL statement used.
+NOTE: DATA gus.Medicare_NY_DRG689_WRUCA
+
+
+NOTE: Read 32 rows from gus.Medicare_NY_DRG689_WRUCA.
+NOTE: Wrote gus.Medicare_NY_DRG689_WRUCA (32 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC TTEST data=gus.Medicare_NY_DRG689_WRUCA
+
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
